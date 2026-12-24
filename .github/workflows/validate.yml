@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
       - uses: ./.github/actions/setup
       - run: bun run build
-      - run: bun check
+      - run: bun run validate
       - run: bun test
       - run: bun bin/publish-extension.mjs --help
   e2e-tests:
